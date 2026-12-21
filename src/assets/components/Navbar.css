@@ -6,18 +6,19 @@
 
 .travel-header {
     width: 100%;
-    min-height: 160px;
-    position: relative;
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)),
-        url("/images/travel-bg.jpg") center 45% / cover no-repeat;
+    min-height: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    background: transparent;
     font-family: Arial, sans-serif;
 }
 
 .travel-navbar {
     width: 100%;
-    height: 90px;
-    padding: 0 4.3%;
+    height: 96px;
+    padding: 0 6%;
     display: flex;
     align-items: center;
     justify-content: space-between;

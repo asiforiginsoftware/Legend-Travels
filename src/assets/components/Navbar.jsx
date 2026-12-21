@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Navbar.css";
 
-const Navbar = () => {
+const Navbar = ({ onBookNow }) => {
     const [active, setActive] = useState("Home");
     const [menuOpen, setMenuOpen] = useState(false);
 
@@ -21,7 +21,7 @@ const Navbar = () => {
                 {/* Logo */}
                 <a href="/" className="travel-logo">
                     <span className="logo-icon">✈</span>
-                    <span>Legen Travels</span>
+                    <span>Legend Travels</span>
                 </a>
 
                 {/* Navigation */}
@@ -57,7 +57,7 @@ const Navbar = () => {
                         </svg>
                     </button>
 
-                    <button className="book-btn">
+                    <button className="book-btn" onClick={onBookNow}>
                         Book Now
                     </button>
 
